@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHOP — Department Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== DARK MODE TOGGLE ===== -->
+    <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fas fa-store"></i></span>
+                <span class="logo-text">SHOP</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#offers" class="nav-link">Offers</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-wrapper">
+                    <input type="text" class="search-input" id="searchInput" placeholder="Search products..." />
+                    <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                    <button class="voice-btn" title="Voice Search"><i class="fas fa-microphone"></i></button>
+                </div>
+                <button class="btn-login" id="loginBtn"><i class="fas fa-user"></i> Login</button>
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-blob blob1"></div>
+            <div class="hero-blob blob2"></div>
+            <div class="hero-blob blob3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge"><i class="fas fa-bolt"></i> New Arrivals Every Week</div>
+            <h1 class="hero-title">Welcome to Sri Vishnu departmental store</h1>
+            <p class="hero-subtitle">Everything You Need in One Place — Fresh groceries, top electronics, fashion, and
+                more.</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-primary"><i class="fas fa-shopping-bag"></i> Shop Now</a>
+                <a href="#offers" class="btn btn-outline"><i class="fas fa-tag"></i> Explore Offers</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-num">10K+</span><span class="stat-label">Products</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat"><span class="stat-num">Free</span><span class="stat-label">Delivery ₹999+</span></div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card-float card-f1">
+                <i class="fas fa-apple-alt"></i>
+                <span>Fresh Groceries</span>
+            </div>
+            <div class="hero-card-float card-f2">
+                <i class="fas fa-bolt"></i>
+                <span>Flash Sale 40% OFF</span>
+            </div>
+            <div class="hero-card-float card-f3">
+                <i class="fas fa-truck"></i>
+                <span>Same Day Delivery</span>
+            </div>
+            <div class="hero-img-wrap">
+                <div class="hero-img-circle">
+                    <div class="hero-product-grid">
+                        <div class="hp-item" style="--c:#ff6b6b"><i class="fas fa-apple-alt"></i></div>
+                        <div class="hp-item" style="--c:#4ecdc4"><i class="fas fa-tshirt"></i></div>
+                        <div class="hp-item" style="--c:#ffe66d"><i class="fas fa-mobile-alt"></i></div>
+                        <div class="hp-item" style="--c:#a29bfe"><i class="fas fa-blender"></i></div>
+                        <div class="hp-item" style="--c:#fd79a8"><i class="fas fa-pump-soap"></i></div>
+                        <div class="hp-item" style="--c:#55efc4"><i class="fas fa-wine-bottle"></i></div>
+                        <div class="hp-item" style="--c:#fdcb6e"><i class="fas fa-headphones"></i></div>
+                        <div class="hp-item" style="--c:#74b9ff"><i class="fas fa-cookie-bite"></i></div>
+                        <div class="hp-center"><i class="fas fa-store"></i><span>SHOP</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MARQUEE BANNER ===== -->
+    <div class="marquee-bar">
+        <div class="marquee-track">
+            <span>🔥 Flash Sale — Up to 50% OFF</span>
+            <span>🛒 Free Delivery on orders above ₹999</span>
+            <span>🎁 Buy 1 Get 1 Free on selected items</span>
+            <span>⭐ Weekend Mega Offers — Don't Miss!</span>
+            <span>📦 Same Day Delivery Available</span>
+            <span>💳 No Cost EMI on Electronics</span>
+            <span>🌿 100% Fresh Organic Groceries</span>
+            <span>🔥 Flash Sale — Up to 50% OFF</span>
+            <span>🛒 Free Delivery on orders above ₹999</span>
+            <span>🎁 Buy 1 Get 1 Free on selected items</span>
+            <span>⭐ Weekend Mega Offers — Don't Miss!</span>
+            <span>📦 Same Day Delivery Available</span>
+            <span>💳 No Cost EMI on Electronics</span>
+            <span>🌿 100% Fresh Organic Groceries</span>
+        </div>
+    </div>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section class="categories section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Browse By</span>
+                <h2 class="section-title">Product <span>Categories</span></h2>
+                <p class="section-sub">Explore our wide range of departments crafted just for you</p>
+            </div>
+            <div class="cat-grid">
+                <div class="cat-card" data-cat="groceries">
+                    <div class="cat-icon-wrap" style="--bg:#fff3cd;--cl:#f59e0b">
+                        <i class="fas fa-carrot"></i>
+                    </div>
+                    <h3>Groceries</h3>
+                    <p>Fresh & Organic</p>
+                    <span class="cat-count">240+ Items</span>
+                    <div class="cat-hover-arrow"><i class="fas fa-arrow-right"></i></div>
+                </div>
+                <div class="cat-card" data-cat="beverages">
+                    <div class="cat-icon-wrap" style="--bg:#dbeafe;--cl:#3b82f6">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <h3>Beverages</h3>
+                    <p>Juices & Drinks</p>
+                    <span class="cat-count">120+ Items</span>
+                    <div class="cat-hover-arrow"><i class="fas fa-arrow-right"></i></div>
+                </div>
+                <div class="cat-card" data-cat="electronics">
+                    <div class="cat-icon-wrap" style="--bg:#ede9fe;--cl:#7c3aed">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Electronics</h3>
+                    <p>Gadgets & Devices</p>
+                    <span class="cat-count">380+ Items</span>
+                    <div class="cat-hover-arrow"><i class="fas fa-arrow-right"></i></div>
+                </div>
+                <div class="cat-card" data-cat="fashion">
+                    <div class="cat-icon-wrap" style="--bg:#fce7f3;--cl:#ec4899">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Fashion</h3>
+                    <p>Clothing & Accessories</p>
+                    <span class="cat-count">500+ Items</span>
+                    <div class="cat-hover-arrow"><i class="fas fa-arrow-right"></i></div>
+                </div>
+                <div class="cat-card" data-cat="home">
+                    <div class="cat-icon-wrap" style="--bg:#d1fae5;--cl:#059669">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Home Essentials</h3>
+                    <p>Décor & Furniture</p>
+                    <span class="cat-count">310+ Items</span>
+                    <div class="cat-hover-arrow"><i class="fas fa-arrow-right"></i></div>
+                </div>
+                <div class="cat-card" data-cat="beauty">
+                    <div class="cat-icon-wrap" style="--bg:#fff1f2;--cl:#f43f5e">
+                        <i class="fas fa-pump-soap"></i>
+                    </div>
+                    <h3>Beauty Products</h3>
+                    <p>Skincare & Cosmetics</p>
+                    <span class="cat-count">180+ Items</span>
+                    <div class="cat-hover-arrow"><i class="fas fa-arrow-right"></i></div>
+                </div>
+                <div class="cat-card" data-cat="stationery">
+                    <div class="cat-icon-wrap" style="--bg:#fef3c7;--cl:#d97706">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h3>Stationery</h3>
+                    <p>School & Office</p>
+                    <span class="cat-count">95+ Items</span>
+                    <div class="cat-hover-arrow"><i class="fas fa-arrow-right"></i></div>
+                </div>
+                <div class="cat-card" data-cat="snacks">
+                    <div class="cat-icon-wrap" style="--bg:#ffedd5;--cl:#ea580c">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <h3>Snacks</h3>
+                    <p>Chips, Nuts & More</p>
+                    <span class="cat-count">160+ Items</span>
+                    <div class="cat-hover-arrow"><i class="fas fa-arrow-right"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS SECTION ===== -->
+    <section class="products-section section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Top Picks</span>
+                <h2 class="section-title">Featured <span>Products</span></h2>
+                <p class="section-sub">Hand-picked quality items at unbeatable prices</p>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <div class="filter-pills">
+                    <button class="pill active" data-filter="all">All</button>
+                    <button class="pill" data-filter="groceries">Groceries</button>
+                    <button class="pill" data-filter="beverages">Beverages</button>
+                    <button class="pill" data-filter="electronics">Electronics</button>
+                    <button class="pill" data-filter="fashion">Fashion</button>
+                    <button class="pill" data-filter="beauty">Beauty</button>
+                </div>
+                <div class="filter-right">
+                    <select class="price-filter" id="priceFilter">
+                        <option value="all">All Prices</option>
+                        <option value="low">Under ₹500</option>
+                        <option value="mid">₹500 – ₹2000</option>
+                        <option value="high">Above ₹2000</option>
+                    </select>
+                    <select class="sort-filter" id="sortFilter">
+                        <option value="default">Sort By</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Rating</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products are rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== OFFERS SECTION ===== -->
+    <section class="offers-section section" id="offers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Save Big</span>
+                <h2 class="section-title">Special <span>Offers</span></h2>
+                <p class="section-sub">Limited time deals crafted just for you</p>
+            </div>
+            <div class="offers-grid">
+
+                <!-- Flash Sale Card -->
+                <div class="offer-card flash-sale">
+                    <div class="offer-badge">HOT</div>
+                    <div class="offer-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Flash Sale</h3>
+                    <p>Up to <strong>50% OFF</strong> on Electronics & Groceries</p>
+                    <div class="countdown" id="countdown">
+                        <div class="count-box"><span id="cd-hours">00</span><label>Hours</label></div>
+                        <span class="colon">:</span>
+                        <div class="count-box"><span id="cd-mins">00</span><label>Mins</label></div>
+                        <span class="colon">:</span>
+                        <div class="count-box"><span id="cd-secs">00</span><label>Secs</label></div>
+                    </div>
+                    <a href="#products" class="btn btn-white">Grab Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- BOGO -->
+                <div class="offer-card bogo">
+                    <div class="offer-badge">BOGO</div>
+                    <div class="offer-icon"><i class="fas fa-gift"></i></div>
+                    <h3>Buy 1 Get 1</h3>
+                    <p>Free on <strong>Beauty Products</strong> & <strong>Snacks</strong> this week</p>
+                    <ul class="offer-list">
+                        <li><i class="fas fa-check"></i> Shampoo & Conditioner</li>
+                        <li><i class="fas fa-check"></i> Chips & Namkeen</li>
+                        <li><i class="fas fa-check"></i> Face Wash Range</li>
+                    </ul>
+                    <a href="#products" class="btn btn-white">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Weekend -->
+                <div class="offer-card weekend">
+                    <div class="offer-badge">WKD</div>
+                    <div class="offer-icon"><i class="fas fa-sun"></i></div>
+                    <h3>Weekend Offers</h3>
+                    <p>Flat <strong>₹200 OFF</strong> on orders above <strong>₹1500</strong></p>
+                    <div class="offer-code-wrap">
+                        <span>Use Code:</span>
+                        <span class="offer-code">WEEKEND200</span>
+                        <button class="copy-btn" onclick="copyCode('WEEKEND200')"><i class="fas fa-copy"></i></button>
+                    </div>
+                    <a href="#products" class="btn btn-white">Apply Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Festival -->
+                <div class="offer-card festival">
+                    <div class="offer-badge">FEST</div>
+                    <div class="offer-icon"><i class="fas fa-star"></i></div>
+                    <h3>Festival Discounts</h3>
+                    <p>Extra <strong>15% OFF</strong> using HDFC / SBI Credit Cards</p>
+                    <ul class="offer-list">
+                        <li><i class="fas fa-check"></i> All Electronics</li>
+                        <li><i class="fas fa-check"></i> Fashion Category</li>
+                        <li><i class="fas fa-check"></i> Home Appliances</li>
+                    </ul>
+                    <a href="#products" class="btn btn-white">Know More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="reviews-section section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our <span>Customers</span> Say</h2>
+                <p class="section-sub">Real reviews from real people who love SHOP</p>
+            </div>
+            <div class="reviews-carousel-wrapper">
+                <div class="reviews-carousel" id="reviewsCarousel">
+                    <!-- Rendered by JS -->
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="revPrev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="carousel-dots" id="revDots"></div>
+                    <button class="carousel-btn" id="revNext"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="nl-left">
+                    <div class="nl-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <div>
+                        <h3>Subscribe & Save</h3>
+                        <p>Get exclusive offers, new arrivals & deals straight to your inbox.</p>
+                    </div>
+                </div>
+                <form class="nl-form" onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="Enter your email address..." required />
+                    <button type="submit" class="btn btn-primary">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact-section section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span>Us</span></h2>
+                <p class="section-sub">We're here to help, anytime</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon" style="--c:#3b82f6"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Market Street, Chennai, Tamil Nadu 600001</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon" style="--c:#10b981"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 98765 43210</p>
+                            <p>+91 98765 43211</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon" style="--c:#f59e0b"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>support@shop.in</p>
+                            <p>sales@shop.in</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon" style="--c:#ec4899"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Store Hours</h4>
+                            <p>Mon–Sat: 9AM – 10PM</p>
+                            <p>Sunday: 10AM – 8PM</p>
+                        </div>
+                    </div>
+                    <div class="social-row">
+                        <a href="#" class="social-icon" style="--c:#1877f2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" style="--c:#e4405f"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" style="--c:#1da1f2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon" style="--c:#ff0000"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon" style="--c:#25d366"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="submitContact(event)">
+                    <h3>Send a Message</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Your Name" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="Your Email" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="How can we help?" />
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="5" placeholder="Write your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-btn">Send Message <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-icon"><i class="fas fa-store"></i></span>
+                        <span class="logo-text">SHOP</span>
+                    </a>
+                    <p>Your one-stop department store for groceries, electronics, fashion and everything in between.
+                        Quality you can trust, prices you'll love.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#categories"><i class="fas fa-chevron-right"></i> Categories</a></li>
+                        <li><a href="#products"><i class="fas fa-chevron-right"></i> Products</a></li>
+                        <li><a href="#offers"><i class="fas fa-chevron-right"></i> Offers</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Customer Support</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Track Order</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Returns & Refund</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Size Guide</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Loyalty Points</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Delivery Policy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Cookie Policy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Download App</h4>
+                    <p style="color:var(--text-muted);font-size:0.85rem;margin-bottom:1rem;">Shop on the go with SHOP
+                        app</p>
+                    <a href="#" class="app-btn"><i class="fab fa-apple"></i> App Store</a>
+                    <a href="#" class="app-btn"><i class="fab fa-google-play"></i> Google Play</a>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-cc-stripe"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 SHOP Department Store. All rights reserved. Made with <i class="fas fa-heart"
+                        style="color:#ef4444"></i> in India.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== CART SIDEBAR ===== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> My Cart <span id="cartItemCount">0</span></h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+                <a href="#products" class="btn btn-primary">Start Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none">
+            <div class="cart-total-row">
+                <span>Subtotal</span><span id="cartSubtotal">₹0</span>
+            </div>
+            <div class="cart-total-row">
+                <span>Delivery</span><span>Free</span>
+            </div>
+            <div class="cart-total-row total">
+                <span>Total</span><span id="cartTotal">₹0</span>
+            </div>
+            <button class="btn btn-primary full-btn" onclick="checkout()"><i class="fas fa-lock"></i> Checkout</button>
+            <button class="btn btn-outline full-btn" onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT QUICK VIEW MODAL ===== -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="product-modal" id="productModal">
+        <button class="close-modal" id="closeModal"><i class="fas fa-times"></i></button>
+        <div class="modal-content" id="modalContent"></div>
+    </div>
+
+    <!-- ===== LOGIN MODAL ===== -->
+    <div class="modal-overlay" id="loginOverlay"></div>
+    <div class="login-modal" id="loginModal">
+        <button class="close-modal" id="closeLogin"><i class="fas fa-times"></i></button>
+        <div class="login-modal-inner">
+            <div class="login-header">
+                <div class="logo"><span class="logo-icon"><i class="fas fa-store"></i></span><span
+                        class="logo-text">SHOP</span></div>
+                <h3 id="authTitle">Welcome Back!</h3>
+                <p id="authSub">Login to your SHOP account</p>
+            </div>
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="loginTab" onclick="switchTab('login')">Login</button>
+                <button class="auth-tab" id="registerTab" onclick="switchTab('register')">Register</button>
+            </div>
+            <form id="loginForm" class="auth-form" onsubmit="handleAuth(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="Enter your email" required />
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" placeholder="Enter your password" required />
+                </div>
+                <a href="#" class="forgot-pass">Forgot Password?</a>
+                <button type="submit" class="btn btn-primary full-btn">Login <i class="fas fa-sign-in-alt"></i></button>
+                <p class="or-divider"><span>or continue with</span></p>
+                <div class="social-login">
+                    <button type="button" class="social-auth-btn google"><i class="fab fa-google"></i> Google</button>
+                    <button type="button" class="social-auth-btn fb"><i class="fab fa-facebook-f"></i> Facebook</button>
+                </div>
+            </form>
+            <form id="registerForm" class="auth-form" style="display:none" onsubmit="handleAuth(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Your full name" required />
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="Your email" required />
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" placeholder="Create a strong password" required />
+                </div>
+                <button type="submit" class="btn btn-primary full-btn">Create Account <i
+                        class="fas fa-user-plus"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===== AI CHATBOT BUTTON ===== -->
+    <div class="chatbot-wrap">
+        <div class="chatbot-tooltip">Need help? Chat with us!</div>
+        <button class="chatbot-btn" id="chatbotBtn" onclick="toggleChatbot()">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+    <div class="chatbot-box" id="chatbotBox">
+        <div class="chatbot-head">
+            <div><strong>SHOP Assistant</strong>
+                <p>AI-powered support</p>
+            </div>
+            <button onclick="toggleChatbot()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-msgs" id="chatbotMsgs">
+            <div class="bot-msg">Hi! 👋 I'm your SHOP AI assistant. How can I help you today?</div>
+            <div class="bot-quick-btns">
+                <button onclick="quickChat('Track my order')">Track Order</button>
+                <button onclick="quickChat('Today\'s offers')">Today\'s Offers</button>
+                <button onclick="quickChat('Return policy')">Returns</button>
+            </div>
+        </div>
+        <form class="chatbot-input" onsubmit="sendChatMsg(event)">
+            <input type="text" id="chatInput" placeholder="Type a message..." />
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+
+    <!-- ===== TOAST ===== -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
